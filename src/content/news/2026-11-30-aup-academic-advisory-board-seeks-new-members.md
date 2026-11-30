@@ -1,8 +1,8 @@
 ---
 templateKey: news
 title: AUP Academic Advisory Board seeks new members
-summary: AUP is seeking three new members to refresh the existing academic
-  board, learn more about the posts and how to apply here
+summary: AUP is seeking new members for academic advisory board, read on to
+  learn more about the posts and how to apply.
 date: 2026-11-30T12:00:00.000+00:00
 ---
 [Aberdeen University Press](https://aberdeenunipress.org/) is seeking to refresh its existing Academic Advisory Board and would like to invite expressions of interest for three researchers to join. We encourage applications from researchers in all disciplines, to ensure balanced representation on the Board. Applications from those engaged with interdisciplinary research and in the SHAPE disciplines are particularly welcomed.
